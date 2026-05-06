@@ -1,0 +1,17 @@
+{
+  "disableAllHooks": false,
+  "permissions": {
+    "allow": ["Edit(*)", "Write(*)", "Bash(*)", "WebFetch(domain:*)", "WebSearch", "mcp__*"],
+    "ask": [
+      "Bash(rm *)", "Bash(rmdir *)", "Bash(git push *)", "Bash(docker *)",
+      "Bash(npm *)", "Bash(pip *)", "Bash(yarn *)", "Bash(pnpm *)",
+      "Bash(kubectl *)", "Bash(kill *)"
+    ],
+    "deny": []
+  },
+  "env": {
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80"
+  },
+  "enableAllProjectMcpServers": true,
+  "respectGitignore": true
+}

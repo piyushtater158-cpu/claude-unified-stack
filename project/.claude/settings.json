@@ -1,0 +1,29 @@
+{
+  "disableAllHooks": false,
+  "permissions": {
+    "allow": ["Edit(*)", "Write(*)", "Bash(*)", "WebFetch(domain:*)", "WebSearch", "mcp__*"],
+    "ask": ["Bash(rm *)", "Bash(git push *)", "Bash(docker *)", "Bash(npm *)", "Bash(pip *)"],
+    "deny": []
+  },
+  "plansDirectory": "./reports",
+  "respectGitignore": true,
+  "env": {"CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "80"},
+  "attribution": {
+    "commit": "Co-Authored-By: Claude <noreply@anthropic.com>",
+    "pr": "Generated with Claude Code"
+  },
+  "hooks": {
+    "PreToolUse":        [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "PostToolUse":       [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "SessionStart":      [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true, "once": true}]}],
+    "SessionEnd":        [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true, "once": true}]}],
+    "Stop":              [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "PreCompact":        [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true, "once": true}]}],
+    "PostCompact":       [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "SubagentStart":     [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "SubagentStop":      [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "PermissionRequest": [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "PermissionDenied":  [{"hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}],
+    "FileChanged":       [{"matcher": ".env|.env.local|.envrc", "hooks": [{"type": "command", "command": "python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/hooks.py", "timeout": 5000, "async": true}]}]
+  }
+}

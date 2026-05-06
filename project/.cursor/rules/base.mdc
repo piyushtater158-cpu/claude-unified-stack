@@ -1,0 +1,10 @@
+---
+description: Base Cursor rules — applies to all files
+globs: ["**/*"]
+alwaysApply: true
+---
+Use bun for all JS/TS.
+Follow conventional commit format.
+Read .claude/agent-memory/project-learnings.md before starting any task.
+Run tests before marking any task complete.
+Never push to main directly.

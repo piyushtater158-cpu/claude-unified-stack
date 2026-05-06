@@ -1,0 +1,6 @@
+# Claude Code — do not commit
+.claude/agent-memory/session.log
+.claude/settings.local.json
+reports/
+
+# project-learnings.md is intentionally NOT here — commit it for team memory
